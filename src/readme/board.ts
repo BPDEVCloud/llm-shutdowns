@@ -23,6 +23,8 @@ export interface BoardRow {
   provider: string;
   providerName: string;
   providerUrl: string;
+  /** The provider's logo file from the root, or null without one. */
+  providerLogo: string | null;
   day: string;
   /** Days from today: 0 today, negative once past. */
   days: number;
@@ -35,6 +37,8 @@ export interface BoardRow {
 export interface ProviderLine {
   name: string;
   url: string;
+  /** The provider's logo file from the root, or null without one. */
+  logo: string | null;
   soon: number;
   scheduled: number;
   next: string | null;
@@ -85,6 +89,7 @@ function rowsOf(models: Dated[], catalog: Catalog, site: string): BoardRow[] {
         provider: m.provider,
         providerName: catalog.providers.get(m.provider)?.entry.name ?? m.provider,
         providerUrl: `${site}/models/${m.provider}/`,
+        providerLogo: catalog.providers.get(m.provider)?.logo ?? null,
         day: m.day,
         days: m.days,
         outcome: m.entry.outcome,
@@ -108,6 +113,7 @@ function providerLines(catalog: Catalog, upcoming: Dated[], site: string): Provi
     const line = lines.get(m.provider) ?? {
       name: p?.entry.name ?? m.provider,
       url: `${site}/models/${m.provider}/`,
+      logo: p?.logo ?? null,
       soon: 0,
       scheduled: 0,
       next: null,

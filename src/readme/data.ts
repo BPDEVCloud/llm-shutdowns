@@ -1,5 +1,4 @@
-// The README's "use the data" and calendar sections, right under the first
-// table. The examples call the next model to go and its provider, and the JSON
+// The README's "use the data" section, right under the table. The examples call the next model to go and its provider, and the JSON
 // shown is what that model's file answers, so none of it goes stale.
 import type { Board, BoardRow } from "./board.js";
 import { mainIds } from "./cells.js";
@@ -41,13 +40,14 @@ function examplesOf(row: BoardRow, board: Board): string[] {
 }
 
 export function dataSections(board: Board): string {
-  const rows = [...board.soon, ...board.soonElsewhere, ...board.later];
+  const rows = [...board.soon, ...board.soonElsewhere];
   const readable = (r: BoardRow) => (r.models[0]?.replacement?.length ?? 999) <= SHORT_REPLACEMENT;
   const next = rows.find(readable) ?? rows[0];
   return [
-    "## 🔌 Use the data",
+    "## Use the data",
+    "Free, no key. Each model's file gives its shutdown date and the model to use instead.",
     ...(next ? examplesOf(next, board) : []),
-    "## 📅 Add the shutdowns to your calendar",
+    "Every shutdown as a calendar event: subscribe to this address in your calendar app.",
     ["```text", CALENDAR_URL, "```"].join("\n"),
   ].join("\n\n");
 }
