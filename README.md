@@ -50,7 +50,7 @@
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`kimi-k2`](https://manifest.build/models/together-ai/kimi-k2/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`Kimi-K2-0905`</sub> |
 
 <details>
-<summary><b>152 more model shutdowns</b></summary>
+<summary><b>153 more model shutdowns</b></summary>
 
 | Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
@@ -119,6 +119,7 @@
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`rundiffusion/juggernaut-lightning-flux`](https://manifest.build/models/together-ai/rundiffusion/juggernaut-lightning-flux/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
 | <sub>**Jan&nbsp;5,&nbsp;2027**</sub> | <sub>[`flux-1.1-pro`](https://manifest.build/models/azure-ai-foundry/flux-1.1-pro/)</sub> | <sub><img src="data/logos/azure-ai-foundry.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Azure&nbsp;AI&nbsp;Foundry](https://manifest.build/models/azure-ai-foundry/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
 | <sub>**Jan&nbsp;5,&nbsp;2027**</sub> | <sub>[`flux.1-kontext-pro`](https://manifest.build/models/azure-ai-foundry/flux.1-kontext-pro/)</sub> | <sub><img src="data/logos/azure-ai-foundry.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Azure&nbsp;AI&nbsp;Foundry](https://manifest.build/models/azure-ai-foundry/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
+| <sub>**Jan&nbsp;5,&nbsp;2027**</sub> | <sub>[`tencent/hy4-flash`](https://manifest.build/models/deepinfra/tencent/hy4-flash/)</sub> | <sub><img src="data/logos/deepinfra.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`tencent/Hy4.1-flash`</sub> |
 | <sub>**Jan&nbsp;6,&nbsp;2027**</sub> | <sub>[`tts-1`](https://manifest.build/models/openai/tts-1/)</sub> | <sub><img src="data/logos/openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`gpt-realtime-2.1-mini`</sub> |
 | <sub>**Jan&nbsp;6,&nbsp;2027**</sub> | <sub>[`tts-1-hd`](https://manifest.build/models/openai/tts-1-hd/)</sub> | <sub><img src="data/logos/openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`gpt-realtime-2.1-mini`</sub> |
 | <sub>**Jan&nbsp;6,&nbsp;2027**</sub> | <sub>[`gpt-4o-mini-tts`](https://manifest.build/models/openai/gpt-4o-mini-tts/)</sub> | <sub><img src="data/logos/openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`gpt-realtime-2.1-mini`</sub> |
@@ -215,14 +216,14 @@
 | :-- | --: | --: | :-- | :-- |
 | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>67</sub> | <sub>67</sub> | <sub>Jan 4, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>27</sub> | <sub>42</sub> | <sub>Jan 6, 2027</sub> | <sub>OpenAI gives at least 6 months' notice before it shuts down a generally available model.</sub> |
-| <sub><img src="data/logos/openrouter.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenRouter](https://manifest.build/models/openrouter/)</sub> | <sub>27</sub> | <sub>32</sub> | <sub>Dec 31</sub> | <sub>—</sub> |
+| <sub><img src="data/logos/openrouter.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenRouter](https://manifest.build/models/openrouter/)</sub> | <sub>27</sub> | <sub>34</sub> | <sub>Dec 31</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/azure-ai-foundry.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Azure&nbsp;AI&nbsp;Foundry](https://manifest.build/models/azure-ai-foundry/)</sub> | <sub>17</sub> | <sub>118</sub> | <sub>Jan 5, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/novita-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Novita&nbsp;AI](https://manifest.build/models/novita-ai/)</sub> | <sub>16</sub> | <sub>16</sub> | <sub>Dec 31</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/amazon-bedrock.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Amazon&nbsp;Bedrock](https://manifest.build/models/amazon-bedrock/)</sub> | <sub>9</sub> | <sub>477</sub> | <sub>Jan 8, 2027</sub> | <sub>Amazon Bedrock gives 6 months' or 45 days' notice before a model reaches end of life.</sub> |
 | <sub><img src="data/logos/fal.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Fal](https://manifest.build/models/fal/)</sub> | <sub>7</sub> | <sub>8</sub> | <sub>Jan 4, 2027</sub> | <sub>—</sub> |
+| <sub><img src="data/logos/deepinfra.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>4</sub> | <sub>8</sub> | <sub>Dec 31</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/anthropic.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Anthropic](https://manifest.build/models/anthropic/)</sub> | <sub>4</sub> | <sub>4</sub> | <sub>Jan 22, 2027</sub> | <sub>Anthropic gives at least 60 days' notice before retiring a publicly released model.</sub> |
 | <sub><img src="data/logos/vertex-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Vertex&nbsp;AI](https://manifest.build/models/vertex-ai/)</sub> | <sub>3</sub> | <sub>8</sub> | <sub>Jan 22, 2027</sub> | <sub>Google posts Vertex AI retirement dates at least 45 days ahead, never moving them earlier.</sub> |
-| <sub><img src="data/logos/deepinfra.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>3</sub> | <sub>7</sub> | <sub>Dec 31</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/ovhcloud-ai-endpoints.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OVHcloud&nbsp;AI&nbsp;Endpoints](https://manifest.build/models/ovhcloud-ai-endpoints/)</sub> | <sub>2</sub> | <sub>10</sub> | <sub>Jan 21, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/lovable-ai-gateway.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Lovable&nbsp;AI&nbsp;Gateway](https://manifest.build/models/lovable-ai-gateway/)</sub> | <sub>2</sub> | <sub>6</sub> | <sub>Jan 6, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/assemblyai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[AssemblyAI&nbsp;API](https://manifest.build/models/assemblyai-api/)</sub> | <sub>2</sub> | <sub>2</sub> | <sub>Jan 14, 2027</sub> | <sub>—</sub> |
@@ -248,7 +249,7 @@ curl https://manifest.build/models/catalog.json       # every model
 ```json
 {
   "version": 1,
-  "generated_at": "2026-12-29T13:33:49.373Z",
+  "generated_at": "2026-12-30T12:52:07.341Z",
   "provider": "openai",
   "model": "tts-1",
   "outcome": "fails",
